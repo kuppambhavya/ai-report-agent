@@ -1,0 +1,14 @@
+[project]
+name = "ai-report-agent"
+version = "0.1.0"
+description = "Messy CSV in, clean data and an AI summary with every number verified out."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

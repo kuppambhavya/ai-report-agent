@@ -1,0 +1,304 @@
+Order ID,Order Date,Region,Product,Quantity,Unit Price,Revenue
+1063,26/06/2026,Aberdeen,USB-C Hub,9,£24.50,£220.50
+1270,2026-06-21,  Edinburgh ,Desk Lamp,9,£19.99,£179.91
+1002,05 Feb 2026,INVERNESS,Laptop Stand,11,£34.99,£384.89
+1005,25/04/2026,  Dundee ,Webcam,1,£59.00,£59.00
+1204,2026-03-13,Glasgow,Laptop Stand,12,£34.99,£419.88
+1275,2026-02-12,Aberdeen,Desk Lamp,1,£19.99,£19.99
+1013,2026-03-04,Aberdeen,USB-C Hub,8,£24.50,£196.00
+1149,21 Jan 2026,Aberdeen,Laptop Stand,7,£34.99,£244.93
+1028,20/03/2026,Inverness,USB-C Hub,1,£24.50,£24.50
+1184,2026-03-30,Aberdeen,Webcam,11,£59.00,£649.00
+1150,07 Jan 2026,Inverness,Laptop Stand,4,£34.99,£139.96
+1119,2026-03-04,Glasgow,Laptop Stand,5,£34.99,£174.95
+1006,09/02/2026,  Edinburgh ,USB-C Hub,6,£24.50,£147.00
+1225,22/01/2026,Aberdeen,Laptop Stand,7,£34.99,£244.93
+1273,2026-05-19,INVERNESS,Laptop Stand,11,£34.99,£384.89
+1003,19/04/2026,glasgow,Laptop Stand,1,£34.99,£34.99
+1001,13 Jun 2026,aberdeen,Laptop Stand,1,£34.99,£34.99
+1253,07/02/2026,inverness,Webcam,4,£59.00,£236.00
+1236,2026-04-05,Inverness,Webcam,12,£59.00,£708.00
+1066,01 Apr 2026,Glasgow,Desk Lamp,10,£19.99,£199.90
+1134,23/04/2026,Aberdeen,Webcam,3,£59.00,£177.00
+1267,27 Mar 2026,Glasgow,Laptop Stand,10,£34.99,£349.90
+1051,18/04/2026,aberdeen,Webcam,5,£59.00,£295.00
+1294,2026-05-20,Edinburgh,Laptop Stand,7,£34.99,£244.93
+1191,2026-02-03,dundee,Laptop Stand,5,£34.99,£174.95
+1176,10 Jan 2026,Aberdeen,Laptop Stand,4,£34.99,£139.96
+1246,28 Apr 2026,Dundee,Laptop Stand,6,£34.99,£209.94
+1050,26 May 2026,Edinburgh,USB-C Hub,10,£24.50,£245.00
+1209,25 May 2026,Glasgow,USB-C Hub,2,£24.50,£49.00
+1088,2026-06-26,glasgow,Laptop Stand,2,£34.99,£69.98
+1282,12/05/2026,Glasgow,USB-C Hub,7,£24.50,£171.50
+1090,2026-02-01,Inverness,Desk Lamp,3,£19.99,£59.97
+1254,17 Jun 2026,Dundee,Laptop Stand,3,£34.99,£104.97
+1299,2026-02-04,edinburgh,Laptop Stand,12,£34.99,£419.88
+1296,30 Mar 2026,Edinburgh,USB-C Hub,12,£24.50,£294.00
+1290,29 Jan 2026,Edinburgh,Desk Lamp,10,£19.99,£199.90
+1110,25 May 2026,Aberdeen,USB-C Hub,8,£24.50,£196.00
+1288,2026-06-05,  Glasgow ,Desk Lamp,2,£19.99,£39.98
+1108,16/06/2026,Glasgow,Laptop Stand,1,£34.99,£34.99
+1124,03 Mar 2026,Dundee,Desk Lamp,11,£19.99,£219.89
+1125,05/01/2026,Dundee,Laptop Stand,5,£34.99,£174.95
+1239,17 Apr 2026,  Edinburgh ,Webcam,4,£59.00,£236.00
+1107,14 Jan 2026,Edinburgh,Webcam,4,£59.00,£236.00
+1212,2026-01-07,Glasgow,USB-C Hub,1,£24.50,£24.50
+1016,26 May 2026,  Dundee ,Webcam,4,£59.00,£236.00
+1295,06/04/2026,Aberdeen,Webcam,12,£59.00,£708.00
+1265,28 Mar 2026,ABERDEEN,Laptop Stand,11,£34.99,£384.89
+1112,21 Mar 2026,GLASGOW,Desk Lamp,7,£19.99,£139.93
+1143,2026-03-01,DUNDEE,Webcam,12,£59.00,£708.00
+1024,10 Feb 2026,Aberdeen,Desk Lamp,1,£19.99,£19.99
+1049,18/01/2026,DUNDEE,Laptop Stand,11,£34.99,£384.89
+1231,27 May 2026,Inverness,USB-C Hub,7,£24.50,£171.50
+1274,07/04/2026,Inverness,USB-C Hub,3,£24.50,£73.50
+1245,2026-05-09,Edinburgh,Webcam,2,£59.00,£118.00
+1138,2026-06-08,Dundee,USB-C Hub,9,£24.50,£220.50
+1242,2026-01-15,Glasgow,Laptop Stand,4,£34.99,£139.96
+1046,23/05/2026,aberdeen,Desk Lamp,3,£19.99,£59.97
+1056,20 May 2026,INVERNESS,Webcam,10,£59.00,£590.00
+1203,17 Jun 2026,Dundee,Laptop Stand,8,£34.99,£279.92
+1160,11/06/2026,Aberdeen,USB-C Hub,12,£24.50,£294.00
+1214,15/05/2026,Dundee,Laptop Stand,12,£34.99,£419.88
+1233,2026-03-11,edinburgh,Webcam,6,£59.00,£354.00
+1014,2026-06-13,edinburgh,USB-C Hub,11,£24.50,£269.50
+1060,06 Mar 2026,Dundee,Laptop Stand,2,£34.99,£69.98
+1101,08 Jan 2026,Dundee,Desk Lamp,6,£19.99,£119.94
+1186,2026-05-27,ABERDEEN,Webcam,10,£59.00,£590.00
+1057,22/05/2026,glasgow,Webcam,11,£59.00,£649.00
+1021,2026-04-19,Inverness,Laptop Stand,7,£34.99,£244.93
+1248,2026-03-25,ABERDEEN,USB-C Hub,10,£24.50,£245.00
+1010,28/02/2026,  Edinburgh ,Webcam,2,£59.00,£118.00
+1059,29 Mar 2026,Aberdeen,USB-C Hub,11,£24.50,£269.50
+1153,2026-05-06,  Dundee ,Laptop Stand,8,£34.99,£279.92
+1271,2026-02-16,glasgow,USB-C Hub,6,£24.50,£147.00
+1179,2026-03-17,glasgow,Webcam,6,£59.00,£354.00
+1062,24/04/2026,EDINBURGH,Desk Lamp,9,£19.99,£179.91
+1118,2026-03-11,inverness,Desk Lamp,8,£19.99,£159.92
+1038,2026-04-21,Dundee,Webcam,7,£59.00,£413.00
+1070,28/04/2026,GLASGOW,Webcam,5,£59.00,£295.00
+1213,05/01/2026,Glasgow,USB-C Hub,5,£24.50,£122.50
+1194,30/04/2026,Dundee,Laptop Stand,3,£34.99,£104.97
+1097,30/04/2026,  Dundee ,Desk Lamp,1,£19.99,£19.99
+1054,2026-01-19,Glasgow,USB-C Hub,9,£24.50,£220.50
+1087,2026-06-28,GLASGOW,Desk Lamp,8,£19.99,£159.92
+1027,03/06/2026,Edinburgh,Webcam,8,£59.00,£472.00
+1084,19/06/2026,aberdeen,Webcam,2,£59.00,£118.00
+1281,13/05/2026,glasgow,Laptop Stand,5,£34.99,£174.95
+1260,09 Apr 2026,Edinburgh,Desk Lamp,10,£19.99,£199.90
+1104,2026-04-29,  Dundee ,USB-C Hub,1,£24.50,£24.50
+1092,21 May 2026,Dundee,Desk Lamp,3,£19.99,£59.97
+1117,28/04/2026,Inverness,USB-C Hub,7,£24.50,£171.50
+1004,04/06/2026,Inverness,Laptop Stand,9,£34.99,£314.91
+1006,09/02/2026,  Edinburgh ,USB-C Hub,6,£24.50,£147.00
+1073,18/05/2026,aberdeen,Webcam,1,£59.00,£59.00
+1044,04/05/2026,  Glasgow ,USB-C Hub,7,£24.50,£171.50
+1182,2026-06-13,Edinburgh,Webcam,8,£59.00,£472.00
+1163,2026-03-11,Glasgow,Desk Lamp,8,£19.99,£159.92
+1154,2026-06-21,Dundee,Laptop Stand,3,£34.99,£104.97
+1085,20/02/2026,Glasgow,USB-C Hub,1,£24.50,£24.50
+1103,01 Jun 2026,DUNDEE,Laptop Stand,2,£34.99,£69.98
+1222,2026-06-16,Glasgow,USB-C Hub,7,£24.50,£171.50
+1177,24 Jan 2026,Edinburgh,Desk Lamp,2,£19.99,£39.98
+1076,28/05/2026,DUNDEE,USB-C Hub,5,£24.50,£122.50
+1262,2026-01-16,Edinburgh,Desk Lamp,2,£19.99,£39.98
+1256,2026-06-10,Edinburgh,Webcam,3,£59.00,£177.00
+1065,11 Jan 2026,,Webcam,4,£59.00,£236.00
+1012,10 Mar 2026,Glasgow,Laptop Stand,10,£34.99,£349.90
+1069,29/06/2026,dundee,Laptop Stand,7,£34.99,£244.93
+1079,2026-06-20,Aberdeen,Desk Lamp,6,£19.99,£119.94
+1257,11 Jun 2026,  Edinburgh ,Webcam,5,£59.00,£295.00
+1216,12 Jan 2026,EDINBURGH,Webcam,8,£59.00,£472.00
+1230,2026-01-28,Edinburgh,Webcam,9,£59.00,£531.00
+1215,03 Apr 2026,Glasgow,Laptop Stand,8,£34.99,£279.92
+1071,2026-02-19,Edinburgh,Desk Lamp,6,£19.99,£119.94
+1145,20/05/2026,Aberdeen,USB-C Hub,11,£24.50,£269.50
+1026,09 Feb 2026,Inverness,Webcam,3,£59.00,£177.00
+1195,2026-05-23,edinburgh,Webcam,2,£59.00,£118.00
+1011,2026-04-27,aberdeen,Webcam,3,£59.00,£177.00
+1109,09/06/2026,Dundee,USB-C Hub,4,£24.50,£98.00
+1247,13/06/2026,DUNDEE,Desk Lamp,5,£19.99,£99.95
+1202,28 Jun 2026,Glasgow,Desk Lamp,10,£19.99,£199.90
+1091,02 Jun 2026,Inverness,Webcam,8,£59.00,£472.00
+1121,2026-02-16,  Aberdeen ,Desk Lamp,4,£19.99,"£48,500.00"
+1122,02/06/2026,Inverness,Webcam,9,£59.00,£531.00
+1173,2026-04-15,  Aberdeen ,USB-C Hub,2,£24.50,£49.00
+1029,22 Jan 2026,GLASGOW,Desk Lamp,2,£19.99,£39.98
+1091,02 Jun 2026,Inverness,Webcam,8,£59.00,£472.00
+1158,2026-06-09,edinburgh,Desk Lamp,11,£19.99,£219.89
+1083,11/05/2026,edinburgh,Desk Lamp,12,£19.99,£239.88
+1042,20/01/2026,Edinburgh,Desk Lamp,9,£19.99,£179.91
+1280,14 Jan 2026,Edinburgh,Desk Lamp,6,£19.99,£119.94
+1078,26/03/2026,Aberdeen,Webcam,11,£59.00,£649.00
+1263,14 Feb 2026,Dundee,Laptop Stand,4,£34.99,£139.96
+1169,2026-03-03,  Edinburgh ,Desk Lamp,4,£19.99,£79.96
+1015,2026-01-09,edinburgh,Webcam,7,£59.00,£413.00
+1129,18/05/2026,dundee,USB-C Hub,4,£24.50,£98.00
+1111,2026-02-12,Edinburgh,Laptop Stand,3,£34.99,£104.97
+1197,13 Jun 2026,Glasgow,Webcam,2,£59.00,£118.00
+1047,2026-01-15,EDINBURGH,Laptop Stand,12,£34.99,£419.88
+1232,14 Jun 2026,ABERDEEN,Laptop Stand,10,£34.99,£349.90
+1237,14 Jan 2026,Edinburgh,USB-C Hub,3,£24.50,£73.50
+1207,01 Feb 2026,Glasgow,Desk Lamp,2,£19.99,£39.98
+1159,2026-05-21,DUNDEE,USB-C Hub,5,£24.50,£122.50
+1210,01 Mar 2026,edinburgh,Webcam,3,£59.00,£177.00
+1161,22/05/2026,Edinburgh,Desk Lamp,2,£19.99,£39.98
+1187,18/06/2026,Inverness,Desk Lamp,5,£19.99,£99.95
+1240,29 Jan 2026,Inverness,Webcam,11,£59.00,£649.00
+1190,2026-06-10,Edinburgh,Laptop Stand,5,£34.99,£174.95
+1148,29 Jun 2026,Inverness,Desk Lamp,5,£19.99,£99.95
+1105,2026-04-27,Aberdeen,Webcam,6,£59.00,£354.00
+1106,2026-04-18,Edinburgh,Webcam,2,£59.00,£118.00
+1135,2026-05-03,DUNDEE,Laptop Stand,2,£34.99,£69.98
+1123,2026-01-22,Dundee,USB-C Hub,12,£24.50,£294.00
+1217,03 May 2026,Edinburgh,Desk Lamp,7,£19.99,£139.93
+1080,2026-02-19,Glasgow,Desk Lamp,11,£19.99,£219.89
+1264,2026-05-15,  Aberdeen ,USB-C Hub,6,£24.50,£147.00
+1185,2026-03-19,edinburgh,USB-C Hub,7,£24.50,£171.50
+1034,31/05/2026,edinburgh,USB-C Hub,1,£24.50,£24.50
+1162,31 Jan 2026,Aberdeen,USB-C Hub,8,£24.50,£196.00
+1120,26/05/2026,Dundee,Desk Lamp,6,£19.99,£119.94
+1289,13 Jan 2026,Inverness,USB-C Hub,7,£24.50,£171.50
+1277,03/03/2026,Aberdeen,Webcam,8,£59.00,£472.00
+1142,15 Apr 2026,dundee,Desk Lamp,12,£19.99,£239.88
+1172,2026-04-23,Edinburgh,Laptop Stand,9,£34.99,£314.91
+1211,2026-02-07,GLASGOW,USB-C Hub,9,£24.50,£220.50
+1127,21 May 2026,dundee,Webcam,6,£59.00,£354.00
+1238,2026-03-11,Dundee,Desk Lamp,11,£19.99,£219.89
+1220,25 Mar 2026,Aberdeen,Desk Lamp,10,£19.99,£199.90
+1193,07 Mar 2026,Aberdeen,Desk Lamp,5,£19.99,£99.95
+1252,19 Feb 2026,glasgow,Webcam,6,£59.00,£354.00
+1058,2026-01-28,inverness,USB-C Hub,5,£24.50,£122.50
+1131,15 Feb 2026,INVERNESS,Webcam,1,£59.00,£59.00
+1234,06/02/2026,EDINBURGH,Desk Lamp,2,£19.99,£39.98
+1188,13/01/2026,Inverness,Desk Lamp,5,£19.99,£99.95
+1164,07 Feb 2026,Inverness,Desk Lamp,4,£19.99,£79.96
+1250,2026-04-12,  Glasgow ,Webcam,12,£59.00,£708.00
+1077,2026-05-18,Edinburgh,USB-C Hub,6,£24.50,£147.00
+1075,22 Mar 2026,  Edinburgh ,Desk Lamp,10,£19.99,£199.90
+1139,18 Mar 2026,INVERNESS,Desk Lamp,5,£19.99,£99.95
+1259,15/03/2026,Inverness,Laptop Stand,11,£34.99,£384.89
+1017,2026-06-14,glasgow,Desk Lamp,3,£19.99,£59.97
+1089,28 Jun 2026,Glasgow,Desk Lamp,1,£19.99,£19.99
+1171,10 Jan 2026,Aberdeen,USB-C Hub,9,£24.50,£220.50
+1082,2026-04-21,Dundee,Webcam,8,£59.00,£472.00
+1175,17 May 2026,Dundee,Desk Lamp,6,£19.99,£119.94
+1023,2026-05-18,edinburgh,Webcam,11,£59.00,£649.00
+1291,28/05/2026,Aberdeen,USB-C Hub,12,£24.50,£294.00
+1297,2026-03-27,  Inverness ,USB-C Hub,1,£24.50,£24.50
+1045,2026-04-10,Dundee,Webcam,8,£59.00,£472.00
+1227,01 Feb 2026,Dundee,Desk Lamp,6,£19.99,£119.94
+1300,2026-01-12,Aberdeen,USB-C Hub,1,£24.50,£24.50
+1035,09 Jan 2026,glasgow,Webcam,2,£59.00,£118.00
+1032,16 Jun 2026,DUNDEE,Webcam,8,£59.00,£472.00
+1052,12 Apr 2026,Aberdeen,USB-C Hub,11,£24.50,£269.50
+1126,20 Mar 2026,  Inverness ,Webcam,8,£59.00,£472.00
+1178,27/06/2026,Aberdeen,Webcam,1,£59.00,£59.00
+1074,09 Mar 2026,  Dundee ,Laptop Stand,2,£34.99,£69.98
+1269,07 Apr 2026,INVERNESS,Webcam,3,£59.00,£177.00
+1055,2026-01-18,Glasgow,USB-C Hub,6,£24.50,£147.00
+1115,19 Jun 2026,ABERDEEN,Webcam,2,£59.00,£118.00
+1261,27 May 2026,Dundee,USB-C Hub,6,£24.50,£147.00
+1067,2026-03-02,edinburgh,USB-C Hub,3,£24.50,£73.50
+1199,2026-04-29,EDINBURGH,Webcam,11,£59.00,£649.00
+1068,27 Mar 2026,glasgow,Desk Lamp,11,£19.99,£219.89
+1031,2026-02-24,Dundee,USB-C Hub,12,£24.50,£294.00
+1144,01 Mar 2026,Glasgow,Webcam,11,£59.00,£649.00
+1100,20/05/2026,Aberdeen,USB-C Hub,8,£24.50,£196.00
+1133,06 May 2026,Aberdeen,Laptop Stand,1,£34.99,£34.99
+1128,06 Mar 2026,  Glasgow ,USB-C Hub,2,£24.50,£49.00
+1048,03 May 2026,Edinburgh,USB-C Hub,1,£24.50,£24.50
+1283,31/03/2026,Dundee,Laptop Stand,7,£34.99,£244.93
+1007,2026-04-02,Edinburgh,Webcam,10,£59.00,£590.00
+1258,2026-01-19,EDINBURGH,Webcam,8,£59.00,£472.00
+1293,2026-06-21,Edinburgh,Laptop Stand,9,£34.99,£314.91
+1072,13 Mar 2026,Dundee,Webcam,11,£59.00,£649.00
+1167,2026-05-29,Inverness,Desk Lamp,3,£19.99,£59.97
+1081,19/03/2026,aberdeen,Desk Lamp,9,£19.99,£179.91
+1102,30 Apr 2026,Edinburgh,USB-C Hub,10,£24.50,£245.00
+1235,2026-05-16,  Dundee ,USB-C Hub,7,£24.50,£171.50
+1136,11/06/2026,Inverness,Laptop Stand,3,£34.99,£104.97
+1036,05/05/2026,Inverness,USB-C Hub,9,£24.50,£220.50
+1298,2026-06-14,Dundee,USB-C Hub,11,£24.50,£269.50
+1020,13 Jan 2026,Glasgow,Laptop Stand,3,£34.99,£104.97
+1196,01 Feb 2026,Aberdeen,Desk Lamp,6,£19.99,£119.94
+1114,03/06/2026,Aberdeen,Laptop Stand,10,£34.99,£349.90
+1286,2026-05-01,Dundee,USB-C Hub,12,£24.50,£294.00
+1095,19/05/2026,  Glasgow ,Laptop Stand,3,£34.99,£104.97
+1116,2026-04-18,Aberdeen,Desk Lamp,2,£19.99,£39.98
+1249,28 Jan 2026,Dundee,USB-C Hub,7,£24.50,£171.50
+1040,28/01/2026,Inverness,USB-C Hub,4,£24.50,£98.00
+1155,15/03/2026,DUNDEE,Desk Lamp,9,£19.99,£179.91
+1241,20/06/2026,Dundee,Webcam,1,£59.00,£59.00
+1146,2026-01-19,Inverness,Laptop Stand,3,£34.99,£104.97
+1099,2026-04-01,Inverness,Webcam,7,£59.00,£413.00
+1276,2026-03-02,dundee,Desk Lamp,10,£19.99,£199.90
+1284,2026-03-02,GLASGOW,Desk Lamp,2,£19.99,£39.98
+1166,2026-05-10,Aberdeen,Webcam,1,£59.00,£59.00
+1200,10/01/2026,edinburgh,Webcam,8,£59.00,£472.00
+1061,12/01/2026,aberdeen,Laptop Stand,6,£34.99,£209.94
+1018,24 May 2026,Dundee,Webcam,-4,£59.00,£-98.00
+1033,27/02/2026,Inverness,Laptop Stand,6,£34.99,£209.94
+1009,10/06/2026,EDINBURGH,Webcam,10,£59.00,£590.00
+1113,26 Jun 2026,Aberdeen,USB-C Hub,2,£24.50,£49.00
+1201,2026-05-18,Aberdeen,USB-C Hub,7,,£171.50
+1251,13 Feb 2026,Edinburgh,Laptop Stand,9,£34.99,£314.91
+1156,2026-03-06,Inverness,Webcam,2,£59.00,£118.00
+1092,21 May 2026,Dundee,Desk Lamp,3,£19.99,£59.97
+1037,04/03/2026,EDINBURGH,Desk Lamp,7,£19.99,£139.93
+1008,18/05/2026,inverness,Laptop Stand,7,£34.99,£244.93
+1244,2026-04-21,Inverness,USB-C Hub,3,£24.50,£73.50
+1272,2026-02-05,Edinburgh,USB-C Hub,2,£24.50,£49.00
+1287,21/01/2026,Glasgow,Laptop Stand,5,£34.99,£174.95
+1192,03 Feb 2026,Aberdeen,Webcam,9,£59.00,£531.00
+1206,2026-06-15,aberdeen,Webcam,1,£59.00,£59.00
+1132,2026-01-12,Glasgow,Laptop Stand,9,£34.99,£314.91
+1094,2026-01-20,  Aberdeen ,Webcam,4,£59.00,£236.00
+1208,2026-06-02,Glasgow,Laptop Stand,1,£34.99,£34.99
+1039,2026-01-14,Aberdeen,Laptop Stand,1,£34.99,£34.99
+1030,02 May 2026,Inverness,USB-C Hub,5,£24.50,£122.50
+1141,10 Feb 2026,edinburgh,USB-C Hub,3,£24.50,£73.50
+1223,27 Apr 2026,  Edinburgh ,Desk Lamp,7,£19.99,£139.93
+1181,08 Apr 2026,glasgow,USB-C Hub,8,£24.50,£196.00
+1022,16/05/2026,Edinburgh,Webcam,9,£59.00,£531.00
+1268,21 Mar 2026,  Edinburgh ,Desk Lamp,3,£19.99,£59.97
+1180,16/04/2026,Edinburgh,USB-C Hub,3,£24.50,£73.50
+1228,2026-01-14,ABERDEEN,Webcam,10,£59.00,£590.00
+1086,2026-06-06,inverness,Laptop Stand,8,£34.99,£279.92
+1219,02 Feb 2026,Inverness,Webcam,10,£59.00,£590.00
+1229,10 May 2026,dundee,USB-C Hub,3,£24.50,£73.50
+1157,01/01/2026,Glasgow,Desk Lamp,7,£19.99,£139.93
+1152,16/06/2026,Inverness,Desk Lamp,5,£19.99,£99.95
+1168,2026-03-27,Glasgow,Desk Lamp,8,£19.99,£159.92
+1278,2026-05-27,Dundee,Desk Lamp,8,£19.99,£159.92
+1053,19 Jan 2026,Inverness,Laptop Stand,8,£34.99,£279.92
+1165,2026-02-04,Aberdeen,Laptop Stand,5,£34.99,£174.95
+1151,06/01/2026,Glasgow,Webcam,10,£59.00,£590.00
+1093,2026-03-05,glasgow,Webcam,9,£59.00,£531.00
+1221,04 Jun 2026,Edinburgh,Desk Lamp,2,£19.99,£39.98
+1041,2026-04-19,Glasgow,USB-C Hub,5,£24.50,£122.50
+1218,2026-04-24,INVERNESS,Laptop Stand,2,£34.99,£69.98
+1043,19/05/2026,Glasgow,Laptop Stand,2,£34.99,£69.98
+1137,22 Jan 2026,Dundee,USB-C Hub,2,£24.50,£49.00
+1266,2026-01-25,Inverness,Desk Lamp,5,£19.99,£99.95
+1292,07 Jun 2026,dundee,Webcam,4,£59.00,£236.00
+1285,26/01/2026,edinburgh,Webcam,3,£59.00,£177.00
+1255,25 May 2026,  Inverness ,Desk Lamp,11,£19.99,£219.89
+1096,2026-02-09,  Dundee ,USB-C Hub,2,£24.50,£49.00
+1174,27/06/2026,Aberdeen,Desk Lamp,11,£19.99,£219.89
+1198,08/06/2026,Edinburgh,Webcam,10,£59.00,£590.00
+1226,23 May 2026,  Inverness ,Laptop Stand,10,£34.99,£349.90
+1205,02 Mar 2026,Aberdeen,Webcam,2,£59.00,£118.00
+1224,22/03/2026,DUNDEE,Webcam,6,£59.00,£354.00
+1189,2026-02-26,Glasgow,USB-C Hub,10,£24.50,£245.00
+1064,07/02/2026,  Aberdeen ,Desk Lamp,3,£19.99,£59.97
+1140,26/01/2026,Aberdeen,USB-C Hub,11,£24.50,£269.50
+1170,02 May 2026,Glasgow,Desk Lamp,7,£19.99,£139.93
+1025,2026-02-15,Inverness,Laptop Stand,11,£34.99,£384.89
+1183,30 Apr 2026,GLASGOW,Webcam,11,£59.00,£649.00
+1147,26/05/2026,Dundee,Webcam,8,£59.00,£472.00
+1098,2026-05-30,DUNDEE,Laptop Stand,10,£34.99,£349.90
+1019,13/04/2026,Inverness,Webcam,4,£59.00,£236.00
+1130,31/05/2026,aberdeen,Webcam,2,£59.00,£118.00
+1243,07/03/2026,Edinburgh,Webcam,6,£59.00,£354.00
+1279,18 Apr 2026,Glasgow,USB-C Hub,4,£24.50,£98.00

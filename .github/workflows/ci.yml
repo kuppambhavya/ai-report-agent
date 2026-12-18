@@ -19,5 +19,5 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - name: Lint
         run: ruff check .
-      - name: Tests (no API key needed: the AI is faked)
+      - name: Tests (no API key needed, the AI is faked)
         run: pytest -v

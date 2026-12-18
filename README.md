@@ -82,7 +82,13 @@ tests/
 
 ## What I learned
 
-_Write 2–3 lines in your own words after you've worked through the code._
+## What I learned
+
+- Silent bugs are worse than crashes. UK day-first date parsing also read `2026-03-05` as 3 May, with no error. The monthly totals were just wrong. I now test date handling explicitly and parse ISO dates separately.
+- Don't trust AI with numbers, check it. Instead of hoping the prompt was good enough, I built a verifier that checks every number in the summary against the real data and sends back exactly which ones were wrong.
+- Try to break your own checks. My verifier let "£7 trillion" through because it only saw the "7". Writing a test that tried to fool it found the gap.
+- One bad row can change the whole story. A single £48,500 typo made one region look dominant. Leaving flagged rows out of totals, and saying so in the report, fixed that.
+- Next I'd check names, not just numbers (the summary could say the wrong region led), and test it on more datasets than my sample.
 
 ---
 

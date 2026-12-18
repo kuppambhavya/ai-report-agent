@@ -4,8 +4,7 @@
 
 ![CI](https://github.com/kuppambhavya/ai-report-agent/actions/workflows/ci.yml/badge.svg)
 
-🔗 **Live demo:** _add your Streamlit link here_  
-🎥 **Demo video:** _add a short GIF or Loom link here_
+🔗 **Live demo:** [Try the app](https://ai-report-agent-h8yusphqev4ggtukxuduuo.streamlit.app/)
 
 ---
 
@@ -80,7 +79,6 @@ tests/
 - The verifier checks numbers, not claims: "Edinburgh led" vs "Glasgow led" isn't checked yet. **Next:** check names in the summary against the breakdown facts.
 - Works best on tabular business data with a clear numeric column.
 
-## What I learned
 
 ## What I learned
 
